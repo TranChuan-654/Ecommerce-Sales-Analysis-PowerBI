@@ -33,8 +33,7 @@ This project focuses on analyzing e-commerce sales performance using Power BI. T
 - Interactive Filters by Month, Country and Platform
 
 ## Dashboard Preview
-
-![E-Commerce Dashboard](Images/Dashboard_Preview.png)
+<img width="640" height="367" alt="Dashboard_Preview" src="https://github.com/user-attachments/assets/af332e9d-bddf-4fec-b2d1-606e18f37f2e" />
 
 ## Key Business Insights
 
